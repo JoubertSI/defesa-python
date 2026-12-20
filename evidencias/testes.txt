@@ -1,0 +1,12 @@
+test_alerta (test_laboratorio.Laboratorio.test_alerta) ... ok
+test_aviso_didatico (test_laboratorio.Laboratorio.test_aviso_didatico) ... ok
+test_duplicata_nao_completa_regra (test_laboratorio.Laboratorio.test_duplicata_nao_completa_regra) ... ok
+test_editor (test_laboratorio.Laboratorio.test_editor) ... ok
+test_eventos_fixos (test_laboratorio.Laboratorio.test_eventos_fixos) ... ok
+test_preserva_ensaio_anterior (test_laboratorio.Laboratorio.test_preserva_ensaio_anterior) ... ok
+test_recuperacao (test_laboratorio.Laboratorio.test_recuperacao) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.006s
+
+OK
